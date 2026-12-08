@@ -1,16 +1,13 @@
-let cislo = prompt("Zadej číslo:");
-let cislo2 = prompt("Zadej druhé číslo:");
-let znak = prompt("Zadej znak (+, -, *, /):");
-if (cislo >= 20 && cislo2 <= 50) {
-    if (znak == "+") {
-        console.log(Number(cislo) + Number(cislo2));}  
-    else if (znak == "-") {
-        console.log(Number(cislo) - Number(cislo2));}
-    else if (znak == "*") {
-        console.log(Number(cislo) * Number(cislo2));}
-    else if (znak == "/") {
-        console.log(Number(cislo) / Number(cislo2));}
-    else {
-        console.log("Neplatný znak");}
+let cislo = prompt("Zadejte číslo:");
+let cislo2 = prompt("Zadejte druhé číslo:");
+let cislo3 = prompt("o kolik chcete čísla posunout? ");
+let postup = prompt("Od menšího k většímu? (ano/ne):");
+if (postup === "ano") {
+    for (let index = Number(cislo); index <= Number(cislo2); index += Number(cislo3)) {
+        console.log(index);
+    }
 } else {
-    console.log("Čísla nejsou v daném rozsahu");}
+    for (let index = Number(cislo2); index >= Number(cislo); index -= Number(cislo3)) {
+        console.log(index);
+    }
+}
